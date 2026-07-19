@@ -1,0 +1,48 @@
+{
+  "name": "react-piano-keyboard",
+  "version": "0.1.0",
+  "description": "A polished, controlled React piano keyboard component (styled-components).",
+  "type": "module",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "theme.css"
+  ],
+  "types": "./dist/index.d.ts",
+  "module": "./dist/react-piano-keyboard.js",
+  "main": "./dist/react-piano-keyboard.umd.cjs",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/react-piano-keyboard.js",
+      "require": "./dist/react-piano-keyboard.umd.cjs"
+    },
+    "./theme.css": "./theme.css"
+  },
+  "sideEffects": [
+    "*.css"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "dev:host": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "styled-components": ">=6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "styled-components": "^6.1.13",
+    "typescript": "~5.9.0",
+    "vite": "^7.0.0",
+    "vite-plugin-dts": "^4.3.0"
+  }
+}
